@@ -17,5 +17,5 @@ jobs:
         with:
           args: >
               -Dsonar.organization=key-235689
-              -Dsonar.projectKey=sonarcube-scan-code
+              -Dsonar.projectKey=check-sonarcloud-projects
               -Dsonar.python.coverage.reportPaths=coverage.xml
